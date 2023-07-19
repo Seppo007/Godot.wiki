@@ -9,4 +9,4 @@
 [Source](https://github.com/Seppo007/Zenva/tree/main/Courses/IntroToGodot)
 
 [Balloon Popper](https://seppo007.github.io/Zenva/Courses/GodotMiniProjects/BalloonPopper/WebGL/BalloonPopper.html) - A 3D interaction PoC where you have to click on balloons until they pop<br>
-[Source](https://github.com/Seppo007/Zenva/tree/main/GodotMiniProjects/BalloonPopper)
+[Source](https://github.com/Seppo007/Zenva/tree/main/Courses/GodotMiniProjects/BalloonPopper)
