@@ -10,3 +10,6 @@
 
 [Balloon Popper](https://seppo007.github.io/Zenva/Courses/GodotMiniProjects/BalloonPopper/WebGL/BalloonPopper.html) - A 3D interaction PoC where you have to click on balloons until they pop<br>
 [Source](https://github.com/Seppo007/Zenva/tree/main/Courses/GodotMiniProjects/BalloonPopper)
+
+[2D Physics](https://seppo007.github.io/Zenva/Courses/GodotMiniProjects/Physics/WebGL/Physics.html) - A 2D demo for using Godot 2D physics<br>
+[Source](https://github.com/Seppo007/Zenva/tree/main/Courses/GodotMiniProjects/Physics)
