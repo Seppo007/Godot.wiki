@@ -7,3 +7,6 @@
 ## Godot [Zenva Link](https://academy.zenva.com/course/intro-to-godot-4-game-development/)
 [Coin Collector](https://seppo007.github.io/Zenva/Courses/IntroToGodot/WebGL/CoinCollector.html) - A simple collect coins game to get into Godot 4<br>
 [Source](https://github.com/Seppo007/Zenva/tree/main/Courses/IntroToGodot)
+
+[Coin Collector](https://seppo007.github.io/Zenva/Courses/GodotMiniProjects/BalloonPopper/WebGL/BalloonPopper.html) - A 3D interaction PoC where you have to click on balloons until they pop<br>
+[Source](https://github.com/Seppo007/Zenva/tree/main/GodotMiniProjects/BalloonPopper)
