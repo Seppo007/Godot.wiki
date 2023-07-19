@@ -5,5 +5,5 @@
 [Source](https://github.com/Seppo007/Zenva/tree/main/Courses/JSTutorial/GameDev)
 
 ## Godot [Zenva Link](https://academy.zenva.com/course/intro-to-godot-4-game-development/)
-[Crossing Game](https://seppo007.github.io/Zenva/Courses/IntroToGodot/WebGL/CoinCollector.html) - A simple collect coins game to get into Godot 4<br>
+[Coin Collector](https://seppo007.github.io/Zenva/Courses/IntroToGodot/WebGL/CoinCollector.html) - A simple collect coins game to get into Godot 4<br>
 [Source](https://github.com/Seppo007/Zenva/tree/main/Courses/IntroToGodot)
