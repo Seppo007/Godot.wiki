@@ -13,3 +13,6 @@
 
 [2D Physics](https://seppo007.github.io/Zenva/Courses/GodotMiniProjects/Physics/WebGL/Physics.html) - A 2D demo for using Godot 2D physics<br>
 [Source](https://github.com/Seppo007/Zenva/tree/main/Courses/GodotMiniProjects/Physics)
+
+[Ski Collision](https://seppo007.github.io/Zenva/Courses/GodotMiniProjects/SkiCollision/WebGL/SkiCollision.html) - A 3D ski collision game<br>
+[Source](https://github.com/Seppo007/Zenva/tree/main/Courses/GodotMiniProjects/SkiCollision)
