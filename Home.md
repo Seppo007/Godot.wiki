@@ -17,5 +17,5 @@
 [Ski Collision](https://seppo007.github.io/Zenva/Courses/GodotMiniProjects/SkiCollision/WebGL/SkiCollision.html) - A 3D ski collision game<br>
 [Source](https://github.com/Seppo007/Zenva/tree/main/Courses/GodotMiniProjects/SkiCollision)
 
-[2D Platformer](https://seppo007.github.io/Zenva/Courses/2DPlatformer/WebGL/SkiCollision.html) - A simple 2D platformer<br>
+[2D Platformer](https://seppo007.github.io/Zenva/Courses/2DPlatformer/WebGL/2DPlatformer.html) - A simple 2D platformer<br>
 [Source](https://github.com/Seppo007/Zenva/tree/main/Courses/2DPlatformer)
