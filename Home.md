@@ -20,5 +20,5 @@
 [2D Platformer](https://seppo007.github.io/Zenva/Courses/2DPlatformer/WebGL/2DPlatformer.html) - A simple 2D platformer<br>
 [Source](https://github.com/Seppo007/Zenva/tree/main/Courses/2DPlatformer)
 
-[2D Platformer](https://seppo007.github.io/Zenva/Courses/3DPlatformer/WebGL/3DPlatformer.html) - A 3D coin collection platformer<br>
+[3D Platformer](https://seppo007.github.io/Zenva/Courses/3DPlatformer/WebGL/3DPlatformer.html) - A 3D coin collection platformer<br>
 [Source](https://github.com/Seppo007/Zenva/tree/main/Courses/3DPlatformer)
