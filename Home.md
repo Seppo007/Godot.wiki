@@ -25,3 +25,6 @@
 
 [2D RTS](https://seppo007.github.io/Zenva/Courses/2DRTSGame/WebGL/2DRTSGame.html) - A simple 2D RTS PoC<br>
 [Source](https://github.com/Seppo007/Zenva/tree/main/Courses/2DRTSGame)
+
+[Action RPG](https://seppo007.github.io/Zenva/Courses/ActionRPG/WebGL/ActionRPG.html) - Minimalistic Action RPG<br>
+[Source](https://github.com/Seppo007/Zenva/tree/main/Courses/ActionRPG)
