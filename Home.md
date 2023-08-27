@@ -28,3 +28,7 @@
 
 [Action RPG](https://seppo007.github.io/Godot/Zenva/Courses/ActionRPG/WebGL/ActionRPG.html) - Minimalistic Action RPG<br>
 [Source](https://github.com/Seppo007/Godot/tree/main/Zenva/Courses/ActionRPG)
+
+## Godot Testing and PoC stuff
+[3D Mouse unit mouse control with pathfinding](https://seppo007.github.io/Godot/Testing/3DMouseControlWithPathfinding/WebGL/3DMouseControlWithPathfinding) - A PoC for commanding a unit in 3d with and without pathfinding<br>
+[Source](https://github.com/Seppo007/Godot/tree/main/Testing/3DMouseControlWithPathfinding)
